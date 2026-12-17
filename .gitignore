@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+*.pyc
+.streamlit/
+data/splits/
+data/raw/
+case_study/real_world_images/

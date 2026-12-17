@@ -1,0 +1,5 @@
+timestamp,filename,predicted_category,confidence
+2026-12-16T23:24:25,DL.jpeg,plastic,0.99849
+2026-12-17T00:07:55,DL2.jpeg,metal,0.62024
+2026-12-17T00:13:31,DL3.jpeg,paper,0.83487
+2026-12-17T00:25:10,DL4.jpeg,organic,0.69159
